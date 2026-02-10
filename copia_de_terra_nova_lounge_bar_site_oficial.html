@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Terra Nova Lounge Bar</title>
+  <style>
+  :root{
+    --gold:#f5c77a;
+    --dark:#0f0f0f;
+    --card:#161616;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0;
+    font-family:'Segoe UI',system-ui,-apple-system,Arial,sans-serif;
+    background:var(--dark);
+    color:#fff;
+  }
+  header{
+    background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.8)),url('https://images.unsplash.com/photo-1514933651103-005eec06c04b') center/cover no-repeat;
+    padding:90px 20px;
+    text-align:center;
+  }
+  h1{
+    font-size:42px;
+    letter-spacing:2px;
+    margin-bottom:10px;
+  }
+  h2{
+    margin-top:60px;
+    color:var(--gold);
+    font-weight:600;
+  }
+  h3{
+    color:var(--gold);
+    margin-top:40px;
+  }
+  p{line-height:1.7;opacity:.95}
+  section{
+    padding:50px 20px;
+    max-width:1000px;
+    margin:auto;
+  }
+  .btn{
+    display:inline-block;
+    margin:10px 8px;
+    padding:14px 28px;
+    background:var(--gold);
+    color:#000;
+    text-decoration:none;
+    border-radius:999px;
+    font-weight:700;
+    transition:.25s;
+  }
+  .btn:hover{transform:translateY(-2px);opacity:.9}
+  .menu p{
+    display:flex;
+    justify-content:space-between;
+    background:var(--card);
+    padding:10px 14px;
+    border-radius:10px;
+    margin:6px 0;
+  }
+  .menu p strong{background:none}
+  footer{
+    background:#000;
+    padding:40px 20px;
+    text-align:center;
+  }
+  input,select,textarea{
+    width:100%;
+    padding:14px;
+    margin:10px 0;
+    border-radius:12px;
+    border:none;
+    background:#1c1c1c;
+    color:#fff;
+  }
+  input::placeholder{color:#aaa}
+  form .btn{width:100%}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>TERRA NOVA LOUNGE BAR</h1>
+  <p>Cocktails • Tapas • Jantares de Grupo</p>
+  <a href="#menu" class="btn">VER MENU</a>
+  <a href="#reservas" class="btn">RESERVAR JANTAR</a>
+  <a href="https://wa.me/351916407453" class="btn">PEDIR / CONTACTAR</a>
+</header>
+
+<section>
+  <h2>⭐ Os Favoritos da Casa</h2>
+  <p><strong>Cocktails Artesanais</strong> preparados no momento.</p>
+  <p><strong>Cervejas & Artesanais</strong> para todos os gostos.</p>
+  <p><strong>Tapas para Partilhar</strong> ideais para grupos.</p>
+</section>
+
+<section id="menu" class="menu">
+  <h2>📖 Menu</h2>
+
+  <h3>🍸 Cocktails & Drinks</h3>
+  <p>Mojito — 5,00€</p>
+  <p>Caipirinha — 4,00€</p>
+  <p>Piña Colada — 5,50€</p>
+  <p>Aperol Spritz — 5,50€</p>
+  <p>Moscow Mule — 5,00€</p>
+  <p>Pornstar Martini — 6,50€</p>
+  <p>Sex on the Beach — 6,00€</p>
+  <p>Margarita Clássica — 5,50€</p>
+  <p>Margarita de Maracujá — 6,50€</p>
+  <p>Daiquiri de Ananás — 5,50€</p>
+
+  <h3>🍹 Sangrias (2L)</h3>
+  <p>Sangria Ruby — 25,00€</p>
+  <p>Sangria Tropical — 25,00€</p>
+  <p>Sangria Fresh Garden — 27,00€</p>
+
+  <h3>🍺 Cervejas</h3>
+  <p><strong>Clássicas</strong></p>
+  <p>Super Bock — 1,40€</p>
+  <p>Stout — 1,50€</p>
+  <p>Bohemia — 1,70€</p>
+  <p>Heineken / Carlsberg — 1,70€</p>
+  <p><strong>Especiais & Artesanais</strong></p>
+  <p>1906 — 2,70€</p>
+  <p>Somersby — 2,80€</p>
+  <p>Guinness — 5,00€</p>
+  <p>La Trappe — 4,80€</p>
+  <p>Erdinger — 5,50€</p>
+  <p>Chimay — 6,50€</p>
+  <p><strong>Garrafas 0,75L</strong></p>
+  <p>3 Monts — 10,00€</p>
+  <p>La Trappe — 15,00€</p>
+  <p>Chimay — 15,00€</p>
+
+  <h3>🥃 Destilados</h3>
+  <p><strong>Whiskey</strong></p>
+  <p>Cutty Sark — 3,00€</p>
+  <p>Jameson — 5,00€</p>
+  <p>Jack Daniel’s — 6,00€</p>
+  <p>Cardhu — 6,50€</p>
+  <p>Chivas Regal — 5,00€</p>
+  <p>J&B 12 Anos — 5,50€</p>
+  <p>Old Parr — 8,00€</p>
+  <p><strong>Rum</strong></p>
+  <p>Havana Club — 4,50€</p>
+  <p>Captain Morgan — 5,50€</p>
+  <p>Diplomático — 7,50€</p>
+  <p><strong>Licores & Digestivos</strong></p>
+  <p>Licor Beirão — 3,00€</p>
+  <p>Amêndoa Amarga — 3,00€</p>
+  <p>Limoncello — 3,50€</p>
+  <p>Licor de Chocolate — 3,50€</p>
+  <p>Macieira — 2,50€</p>
+  <p>Croft — 2,50€</p>
+  <p>CR&F — 3,00€</p>
+
+  <h3>🍷 Vinhos</h3>
+  <p>Papa Figos (Branco / Tinto) — 13,00€</p>
+  <p>Monte Velho Tinto — 11,00€</p>
+  <p>Piano Tinto — 11,00€</p>
+  <p>Almotriga Branco — 13,00€</p>
+  <p>Casal Garcia — 11,00€</p>
+  <p>Mateus Rosé — 11,00€</p>
+  <p>EA — 11,00€</p>
+
+  <h3>🍟 Tapas & Petiscos</h3>
+  <p>Pão de Alho — 4,00€</p>
+  <p>Batata Palito — 3,50€</p>
+  <p>Batata Rústica — 4,50€</p>
+  <p>6 Asinhas Sweet Chili — 4,50€</p>
+  <p>6 Aros de Lula Panados — 4,50€</p>
+  <p>Ovos Rotos Terra Nova — 7,50€</p>
+  <p>Trinchada Especial da Casa — 4,50€</p>
+  <p>Prego em Bolo do Caco — 5,50€</p>
+
+  <h3>🧀 Tábuas para Partilhar</h3>
+  <p>Tábua de Enchidos (2 pessoas) — 7,50€</p>
+  <p>Tábua de Enchidos (4 pessoas) — 12,00€</p>
+  <p>Tábua Terra Nova — 10,00€</p>
+
+  <h3>🥪 Sandes & Tostas</h3>
+  <p><strong>Baguetes</strong></p>
+  <p>Baguete de Atum — 4,00€</p>
+  <p>Baguete Deliciosa — 4,00€</p>
+  <p>Baguete Bacon & Queijo — 4,00€</p>
+  <p><strong>Tostas</strong></p>
+  <p>Tosta Mista — 2,50€</p>
+  <p>Tosta Terra Nova — 4,50€</p>
+  <p>Tosta Beta — 4,50€</p>
+
+  <h3>🍔 Hambúrgueres</h3>
+  <p>House Burger — 6,00€</p>
+  <p>Duo Burger — 7,50€</p>
+  <p>CB Terra — 6,00€</p>
+
+  <h3>🧑‍🍳 Especialidade</h3>
+  <p>Francesinha Terra Nova — 10,00€</p>
+</section>
+
+<section id="reservas">
+  <h2>🍽️ Jantares de Grupo (+10 pessoas)</h2>
+  <p>Reservas obrigatórias para grupos acima de 10 pessoas.</p>
+
+  <form id="reservaForm">
+    <input type="text" placeholder="Nome" required />
+    <input type="tel" placeholder="Contacto" required />
+    <input type="number" placeholder="Nº de Pessoas" required />
+    <input type="date" required />
+    <input type="time" required />
+    <select>
+      <option>Escolha o prato</option>
+      <option>Bacalhau com Natas</option>
+      <option>Arroz de Pato</option>
+      <option>Pica no Chão</option>
+      <option>Rojões</option>
+      <option>Carne à Alentejana</option>
+      <option>Vitela Estufada</option>
+    </select>
+    <button class="btn" type="submit">ENVIAR PEDIDO</button>
+    <p id="msg" style="display:none;color:var(--gold);margin-top:10px;">Pedido pronto para enviar via WhatsApp ✔</p>
+  </form>
+</section>
+
+<footer>
+  <p>📍 Rua Dona Elvira Barroso 350, 4755-233</p>
+  <p>📞 916 407 453</p>
+  <p><a href="https://www.instagram.com/terranova_lounge_bar" class="btn">INSTAGRAM</a></p>
+</footer>
+
+<script>
+const form = document.getElementById('reservaForm');
+form.addEventListener('submit', function(e){
+  e.preventDefault();
+  const dados = new FormData(form);
+  let texto = 'Reserva Terra Nova%0A';
+  dados.forEach((v,k)=>{ texto += `${k}: ${v}%0A`; });
+  window.open('https://wa.me/351916407453?text=' + texto, '_blank');
+  document.getElementById('msg').style.display='block';
+});
+</script>
+</body>
+</html>
